@@ -1,0 +1,8 @@
+# AI context file (not for public repo)
+ai.context.newProjectStart.md
+
+# Claude Code config
+.claude/
+
+# Printer-specific gcode files
+*.gcode
